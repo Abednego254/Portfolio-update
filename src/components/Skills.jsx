@@ -1,46 +1,66 @@
-// Skills.jsx
 import { motion } from "framer-motion";
 
 function Skills() {
   const skills = [
-    { category: "Languages", items: ["Python", "Java", "Kotlin", "C", "C++"] },
-    { category: "Web Technologies", items: ["HTML", "CSS", "JavaScript", "React", "Flask", "Django"] },
-    { category: "Databases", items: ["MySQL", "Firebase", "Oracle"] },
-    { category: "Mobile Development", items: ["Flutter", "Android Studio (Kotlin)"] },
-    { category: "Tools & Others", items: ["Git & GitHub", "VS Code", "PyCharm", "Figma", "Termux", "Linux"] },
+    { category: "Languages", items: ["Java (SE & EE)", "Python", "Kotlin", "C", "C++"], icon: "💻" },
+    { category: "Web & Enterprise", items: ["React", "Spring Boot", "HTML", "CSS", "JavaScript", "Flask", "Django"], icon: "🌐" },
+    { category: "Databases", items: ["PostgreSQL", "MySQL", "Oracle", "Firebase"], icon: "📊" },
+    { category: "Mobile Development", items: ["Flutter", "Android Studio (Kotlin)"], icon: "📱" },
+    { category: "DevOps & Tools", items: ["Docker", "Jenkins", "GitHub CLI", "GitHub Webhooks", "Git & GitHub", "Linux"], icon: "🛠️" },
+    { category: "Domain Expertise", items: ["Pension Administration", "Accounting Systems"], icon: "📈" },
   ];
 
   return (
-    <section id="skills" className="py-20 bg-gray-100 text-gray-800">
-      <div className="max-w-6xl mx-auto px-6 text-center">
-        <motion.h2
-          className="text-4xl font-bold mb-10"
-          initial={{ opacity: 0, y: -30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-        >
-          Skills & Technologies
-        </motion.h2>
+    <section id="skills" className="py-24 bg-gray-950 relative overflow-hidden border-t border-gray-900">
+      {/* Background ambient lights */}
+      <div className="absolute left-0 bottom-0 w-80 h-80 rounded-full bg-purple-500/5 blur-[100px] pointer-events-none"></div>
+
+      <div className="max-w-6xl mx-auto px-6 relative z-10">
+        <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
+          <motion.h2
+            className="text-3xl sm:text-4xl font-bold tracking-tight font-display"
+            initial={{ opacity: 0, y: -20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            Skills & Technologies
+          </motion.h2>
+          <div className="w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full mx-auto"></div>
+          <p className="text-gray-400 text-sm sm:text-base font-sans">
+            A comprehensive list of my programming languages, frameworks, developer tools, and domain expertise.
+          </p>
+        </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {skills.map((skill, index) => (
             <motion.div
               key={index}
-              className="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transition duration-300"
-              initial={{ opacity: 0, y: 40 }}
+              className="glass-panel p-6 rounded-2xl flex flex-col justify-between hover:border-gray-700/80 transition-all duration-300 shadow-xl"
+              initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: index * 0.1 }}
+              viewport={{ once: true }}
+              transition={{ delay: index * 0.1, duration: 0.6 }}
             >
-              <h3 className="text-2xl font-semibold mb-4 text-blue-600">
-                {skill.category}
-              </h3>
-              <ul className="space-y-2 text-gray-700">
-                {skill.items.map((item, i) => (
-                  <li key={i} className="hover:text-blue-500 transition">
-                    {item}
-                  </li>
-                ))}
-              </ul>
+              <div>
+                <div className="flex items-center space-x-3 mb-6">
+                  <span className="text-2xl">{skill.icon}</span>
+                  <h3 className="text-xl font-bold text-white font-display">
+                    {skill.category}
+                  </h3>
+                </div>
+                
+                <div className="flex flex-wrap gap-2.5">
+                  {skill.items.map((item, i) => (
+                    <span
+                      key={i}
+                      className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-gray-900 border border-gray-800 text-gray-300 hover:text-blue-400 hover:border-blue-500/50 hover:bg-gray-800/80 transition-all duration-200 cursor-default"
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
             </motion.div>
           ))}
         </div>

@@ -1,94 +1,166 @@
+import { motion } from "framer-motion";
+import { Github, ExternalLink, Folder } from "lucide-react";
+
 function Projects() {
   const projects = [
+    {
+      title: "VitalTrack",
+      description:
+        "A full-stack enterprise Java EE application designed and developed during my internship at Systech Limited. Features secure enterprise modules and is fully automated with Docker and Jenkins CI/CD pipelines.",
+      link: "https://github.com/Abednego254/VitalTrack",
+      tags: ["Java EE", "Docker", "Jenkins", "DevOps"],
+    },
     {
       title: "Online Catalogue System",
       description:
         "Developed during internship using Java Spring Boot and React. Enables product management and catalog browsing.",
       link: "https://github.com/Abednego254/store",
+      tags: ["Spring Boot", "React", "REST API"],
     },
     {
       title: "Kiswahili Teaching System",
       description:
         "An AI-assisted platform for teaching Kiswahili through interactive content and assessments.",
-      link: "https://github.com/Abednego254/soma-swahili"
+      link: "https://github.com/Abednego254/soma-swahili",
+      tags: ["Python", "Flask", "AI Integration"],
     },
     {
       title: "M-Pesa Payment App (In Progress)",
       description:
         "A mobile/web app designed to help sellers manage M-Pesa transactions efficiently.",
       link: "https://github.com/Abednego254/Mpesa-API",
+      tags: ["Node.js", "M-Pesa API", "React"],
     },
     {
       title: "BMI Calculator Mobile App",
       description:
         "A cross-platform mobile app built with Flutter in Android Studio to calculate and display users’ BMI with an interactive UI.",
       link: "https://github.com/Abednego254/bmi-tracker",
+      tags: ["Flutter", "Dart", "Android"],
     },
     {
-      title: "Lost and Found Items Tracking Tool",
+      title: "Lost & Found Tracking Tool",
       description:
         "A web-based platform for reporting and recovering lost items efficiently with offline support.",
+      tags: ["React", "Service Workers", "PWA"],
     },
     {
-      title: "Brainspark (Offline AI Assistant)",
+      title: "Brainspark AI Assistant",
       description:
         "An AI-powered academic assistant designed to help students study and find quick academic answers offline.",
+      tags: ["Python", "AI", "Local LLM"],
     },
     {
-      title: "Smart BMI Device (Prototype)",
+      title: "Smart BMI Device Prototype",
       description:
         "A physical device under development that automates BMI calculation and displays results instantly.",
+      tags: ["IoT", "Arduino", "C++"],
     },
     {
-      title: "SamCafe Website (Live)",
+      title: "SamCafe Website",
       description:
         "Business website built for a local café using modern web technologies.",
       link: "https://samcafe-ce959.web.app/",
+      tags: ["HTML/CSS", "JavaScript", "Firebase"],
     },
     {
       title: "Rental App (Live)",
       description:
-        "Rental management platform with both admin and tenant login features, hosted on Render. Reach out to me for logins",
+        "Rental management platform with both admin and tenant login features, hosted on Render. Reach out to me for logins.",
       link: "https://rental-app-n5dp.onrender.com/",
+      tags: ["React", "Node.js", "MongoDB"],
     },
     {
       title: "Smart Intern App",
       description: "An app that integrates AI to help companies and fresh interns from school find each other.",
       link: "https://github.com/Abedie254/smart-intern",
+      tags: ["React Native", "AI", "Tailwind"],
     },
     {
       title: "Nexora Website",
-      description: "A website designed for Nexora Tech Solutions for their advertising the company",
+      description: "A website designed for Nexora Tech Solutions for their advertising the company.",
       link: "https://github.com/Abednego254/nexora",
+      tags: ["React", "Vite", "Framer Motion"],
     }
   ];
 
   return (
-    <section id="projects" className="py-20 bg-gray-900 text-white">
-      <div className="max-w-6xl mx-auto px-6">
-        <h2 className="text-3xl font-bold text-center mb-12">My Projects</h2>
+    <section id="projects" className="py-24 bg-gray-950/40 relative overflow-hidden border-t border-gray-900">
+      {/* Background ambient lighting */}
+      <div className="absolute right-0 top-1/4 w-96 h-96 rounded-full bg-blue-600/5 blur-[120px] pointer-events-none"></div>
+
+      <div className="max-w-6xl mx-auto px-6 relative z-10">
+        <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
+          <motion.h2
+            className="text-3xl sm:text-4xl font-bold tracking-tight font-display"
+            initial={{ opacity: 0, y: -20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            Featured Projects
+          </motion.h2>
+          <div className="w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full mx-auto"></div>
+          <p className="text-gray-400 text-sm sm:text-base font-sans">
+            A showcase of my enterprise engineering, web systems, and IoT prototypes.
+          </p>
+        </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
-            <div
+            <motion.div
               key={index}
-              className="bg-gray-800 rounded-lg shadow-md p-6 hover:shadow-xl transition-transform duration-300 hover:scale-105"
+              className="project-card rounded-2xl p-6 flex flex-col justify-between h-full"
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: index * 0.05 }}
             >
-              <h3 className="text-xl font-semibold mb-2 text-blue-400">
-                {project.title}
-              </h3>
-              <p className="text-gray-300 mb-4">{project.description}</p>
-              {project.link && (
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block mt-2 px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 transition"
-                >
-                  View Project
-                </a>
-              )}
-            </div>
+              <div className="space-y-4">
+                {/* Header Icon & Link */}
+                <div className="flex items-center justify-between">
+                  <div className="p-3 bg-blue-500/10 text-blue-400 rounded-xl">
+                    <Folder size={22} />
+                  </div>
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="p-2 bg-gray-900 border border-gray-800 text-gray-400 hover:text-white rounded-lg hover:border-gray-700 transition duration-200"
+                    >
+                      {project.link.includes("github.com") ? (
+                        <Github size={18} />
+                      ) : (
+                        <ExternalLink size={18} />
+                      )}
+                    </a>
+                  )}
+                </div>
+
+                {/* Info */}
+                <div className="space-y-2">
+                  <h3 className="text-lg font-bold text-white tracking-wide font-display group-hover:text-blue-400">
+                    {project.title}
+                  </h3>
+                  <p className="text-gray-400 text-sm leading-relaxed font-sans">
+                    {project.description}
+                  </p>
+                </div>
+              </div>
+
+              {/* Tags at the bottom */}
+              <div className="flex flex-wrap gap-2 mt-6">
+                {project.tags.map((tag, tagIdx) => (
+                  <span
+                    key={tagIdx}
+                    className="px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider bg-gray-900 border border-gray-800/80 text-gray-500"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
           ))}
         </div>
       </div>
