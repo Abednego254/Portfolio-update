@@ -62,7 +62,7 @@ function About() {
 
             <div className="pt-4">
               <a
-                href="https://abednego-cv.netlify.app/"
+                href="https://abed-cv.netlify.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block px-7 py-3 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-blue-500/10 hover:scale-[1.02] transition-all duration-300"
