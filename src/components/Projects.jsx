@@ -11,6 +11,13 @@ function Projects() {
       tags: ["Java EE", "Docker", "Jenkins", "DevOps"],
     },
     {
+      title: "LimaLink (Final-Year Project)",
+      description:
+        "A platform connecting farmers with tractor operators. Includes a Flutter mobile app that queues actions and retries when connectivity returns, a Node.js API with role-based login, a React/TypeScript admin dashboard, real-time tracking over Socket.io and M-Pesa payments. Containerized with Docker and deployed on Google Cloud Platform. Graded A.",
+      link: "https://github.com/Abednego254/final-year-project",
+      tags: ["Flutter", "React", "TypeScript", "Node.js", "PostgreSQL", "GCP"],
+    },
+    {
       title: "Online Catalogue System",
       description:
         "Developed during internship using Java Spring Boot and React. Enables product management and catalog browsing.",
@@ -20,16 +27,16 @@ function Projects() {
     {
       title: "Kiswahili Teaching System",
       description:
-        "An AI-assisted platform for teaching Kiswahili through interactive content and assessments.",
+        "A platform for teaching Kiswahili, with a Spring Boot REST backend (JWT authentication, JPA, MySQL) and a React frontend.",
       link: "https://github.com/Abednego254/soma-swahili",
-      tags: ["Python", "Flask", "AI Integration"],
+      tags: ["Java", "Spring Boot", "React", "MySQL", "JWT"],
     },
     {
       title: "M-Pesa Payment App (In Progress)",
       description:
-        "A mobile/web app designed to help sellers manage M-Pesa transactions efficiently.",
+        "A Flask backend that helps sellers manage products, stock and invoices, with JWT login for sellers and admins and M-Pesa STK Push payments. Payment callbacks are idempotent, so stock is never deducted twice, and live payment updates reach the frontend over Socket.IO.",
       link: "https://github.com/Abednego254/Mpesa-API",
-      tags: ["Node.js", "M-Pesa API", "React"],
+      tags: ["Python", "Flask", "M-Pesa API", "Socket.IO"],
     },
     {
       title: "BMI Calculator Mobile App",
@@ -71,16 +78,22 @@ function Projects() {
       tags: ["React", "Node.js", "MongoDB"],
     },
     {
-      title: "Smart Intern App",
-      description: "An app that integrates AI to help companies and fresh interns from school find each other.",
-      link: "https://github.com/Abedie254/smart-intern",
-      tags: ["React Native", "AI", "Tailwind"],
-    },
-    {
       title: "Nexora Website",
       description: "A website designed for Nexora Tech Solutions for their advertising the company.",
       link: "https://github.com/Abednego254/nexora",
       tags: ["React", "Vite", "Framer Motion"],
+    },
+    {
+      title: "PocketIQ",
+      description: "A React project built for a training session at Systech Limited.",
+      link: "https://github.com/Abednego254/PocketIQ",
+      tags: ["React", "JavaScript", "Training"],
+    },
+    {
+      title: "ExtJS Training Project",
+      description: "A project from an ExtJS training at Systech Limited.",
+      link: "https://github.com/Abednego254/ms-training",
+      tags: ["ExtJS", "JavaScript", "Training"],
     }
   ];
 

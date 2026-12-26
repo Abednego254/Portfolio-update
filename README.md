@@ -1,12 +1,71 @@
-# React + Vite
+# Abednego Kaume | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website of Abednego Thuranira Kaume, a Computer Science graduate (Laikipia University) and software developer.
 
-Currently, two official plugins are available:
+**Live site:** https://abedi.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Sections
 
-## Expanding the ESLint configuration
+- **Home**: introduction and links to my work and contact form
+- **About**: background, certification and what I have been working on
+- **Experience**: Systech Limited internship and attachment, Fedora Linux, and student mentoring
+- **Skills**: languages, web, mobile, databases, Linux and open source, and DevOps tools
+- **Projects**: selected projects with links to the code
+- **Contact**: a contact form that sends email through EmailJS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Built with
+
+- [React 19](https://react.dev/) and [Vite](https://vite.dev/)
+- [Tailwind CSS 4](https://tailwindcss.com/)
+- [Framer Motion](https://www.framer.com/motion/) for animation
+- [Lucide](https://lucide.dev/) and React Icons
+- [EmailJS](https://www.emailjs.com/) for the contact form
+- Deployed on [Netlify](https://www.netlify.com/)
+
+## Run it locally
+
+You need [Node.js](https://nodejs.org/) installed.
+
+```bash
+git clone https://github.com/Abednego254/Portfolio-update.git
+cd Portfolio-update
+npm install
+npm run dev
+```
+
+Then open the address Vite prints in the terminal, usually http://localhost:5173.
+
+Other scripts:
+
+```bash
+npm run build     # production build into dist/
+npm run preview   # serve the production build locally
+npm run lint      # run ESLint
+```
+
+## Project structure
+
+```
+src/
+  App.jsx             page layout and loading screen
+  components/
+    Navbar.jsx        top navigation
+    Hero.jsx          landing section
+    About.jsx         about me
+    Experience.jsx    work and mentoring experience
+    Skills.jsx        skills grouped by area
+    Projects.jsx      project cards
+    Contacts.jsx      contact form
+    Footer.jsx        footer links
+  assets/             profile photo and logo
+```
+
+## Updating the content
+
+Most content lives in plain arrays at the top of each component, for example `projects` in `Projects.jsx`, `skills` in `Skills.jsx` and `experience` in `Experience.jsx`. Edit the array and the page updates.
+
+## Contact
+
+- Email: abednegokaume@gmail.com
+- GitHub: https://github.com/Abednego254
+- LinkedIn: https://www.linkedin.com/in/kaume-abednego-937469362

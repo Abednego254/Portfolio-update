@@ -36,11 +36,11 @@ function Hero() {
           </h1>
           
           <p className="text-lg sm:text-xl text-gray-300 font-medium font-sans">
-            Computer Science Student | Software Developer | OCA Java SE 8 Certified
+            Computer Science Graduate | Software Developer | OCA Java SE 8 Certified
           </p>
-          
+
           <p className="text-gray-400 max-w-lg leading-relaxed text-sm sm:text-base font-sans">
-            Passionate about building scalable web applications, enterprise Java EE solutions, and cross-platform mobile apps. Interning at Systech Limited, bringing enterprise solutions to life.
+            I build responsive web applications with React, TypeScript and SCSS, enterprise Java solutions, and cross-platform mobile apps. I work on Fedora Linux and completed my software development internship at Systech Limited.
           </p>
           
           <div className="flex flex-wrap gap-4 pt-2">
@@ -87,17 +87,6 @@ function Hero() {
                   className="w-full h-full rounded-full object-cover transition-transform duration-500 hover:scale-105"
                 />
               </div>
-            </div>
-
-            {/* Float badges for decoration */}
-            <div className="absolute -top-2 -right-2 bg-gray-900 border border-gray-800/80 p-2.5 rounded-2xl shadow-xl flex items-center space-x-1.5 hover:-translate-y-1 transition duration-300">
-              <span className="text-xl">☕</span>
-              <span className="text-[10px] font-bold tracking-wider text-gray-400 uppercase">Java Expert</span>
-            </div>
-            
-            <div className="absolute -bottom-2 -left-2 bg-gray-900 border border-gray-800/80 p-2.5 rounded-2xl shadow-xl flex items-center space-x-1.5 hover:-translate-y-1 transition duration-300">
-              <span className="text-xl">⚛️</span>
-              <span className="text-[10px] font-bold tracking-wider text-gray-400 uppercase">React Dev</span>
             </div>
           </div>
         </motion.div>

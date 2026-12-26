@@ -2,12 +2,13 @@ import { motion } from "framer-motion";
 
 function Skills() {
   const skills = [
-    { category: "Languages", items: ["Java (SE & EE)", "Python", "Kotlin", "C", "C++"], icon: "💻" },
-    { category: "Web & Enterprise", items: ["React", "Spring Boot", "HTML", "CSS", "JavaScript", "Flask", "Django"], icon: "🌐" },
+    { category: "Languages", items: ["Java (SE & EE)", "Python", "JavaScript", "TypeScript", "Dart", "Kotlin", "C++"], icon: "💻" },
+    { category: "Web & Enterprise", items: ["React", "Tailwind CSS", "SCSS", "HTML", "CSS", "Spring Boot", "Flask", "Node.js", "Express", "Django"], icon: "🌐" },
     { category: "Databases", items: ["PostgreSQL", "MySQL", "Oracle", "Firebase"], icon: "📊" },
-    { category: "Mobile Development", items: ["Flutter", "Android Studio (Kotlin)"], icon: "📱" },
-    { category: "DevOps & Tools", items: ["Docker", "Jenkins", "GitHub CLI", "GitHub Webhooks", "Git & GitHub", "Linux"], icon: "🛠️" },
-    { category: "Domain Expertise", items: ["Pension Administration", "Accounting Systems"], icon: "📈" },
+    { category: "Mobile Development", items: ["Flutter", "Dart", "Android Studio (Kotlin)"], icon: "📱" },
+    { category: "Linux & Open Source", items: ["Fedora Linux (since 2025)", "Linux command line", "Git & GitHub", "Open-source tooling"], icon: "🐧" },
+    { category: "DevOps & Cloud", items: ["Docker", "Jenkins", "GitHub CLI", "GitHub Webhooks", "Google Cloud Platform", "CI/CD with automated tests"], icon: "🛠️" },
+    { category: "Domain Expertise", items: ["Pension Administration", "Accounting Systems", "M-Pesa Payments"], icon: "📈" },
   ];
 
   return (

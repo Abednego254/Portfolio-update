@@ -49,15 +49,15 @@ function About() {
             </div>
 
             <p className="text-gray-300 leading-relaxed font-sans text-base sm:text-lg">
-              Hello 👋 I’m <span className="font-semibold text-white">Abednego Kaume</span>, a Computer Science student at Laikipia University. I am passionate about software engineering, building reliable enterprise platforms, and solving complex problems with code.
+              Hello 👋 I’m <span className="font-semibold text-white">Abednego Kaume</span>, a Computer Science graduate of Laikipia University (Upper Second Class Honours). I am passionate about software engineering, building reliable enterprise platforms, and solving complex problems with code.
             </p>
 
             <p className="text-gray-300 leading-relaxed font-sans text-sm sm:text-base">
-              I am an <span className="font-semibold text-blue-400">Oracle Certified Associate (OCA) Java SE 8 Programmer</span>. During the first phase of my Software Development Internship at <span className="font-semibold text-purple-400">Systech Limited</span> (Jan 2026 – Present), I designed and built <span className="font-semibold text-pink-400">VitalTrack</span>, a robust enterprise Java EE application. Through this, I developed expertise in accounting integrations, pension administration, and DevOps practices using <span className="font-semibold text-white">Docker, Jenkins, GitHub CLI, and GitHub Webhooks</span>.
+              I am an <span className="font-semibold text-blue-400">Oracle Certified Associate (OCA) Java SE 8 Programmer</span>. During my Software Development Internship at <span className="font-semibold text-purple-400">Systech Limited</span> (Jan 2026 – Dec 2026), I wrote SCSS for <span className="font-semibold text-pink-400">Fundmaster</span>, the company's main pension administration product, and built <span className="font-semibold text-pink-400">VitalTrack</span>, an enterprise Java EE application. I wrote unit tests for every function and set up <span className="font-semibold text-white">Jenkins pipelines with Docker and GitHub Webhooks</span> that run them before each deployment and stop the release when a test fails.
             </p>
 
             <p className="text-gray-300 leading-relaxed font-sans text-sm sm:text-base">
-              My development stack spans building clean React-based frontends, sturdy Spring Boot or Flask backends, and responsive mobile applications using Flutter. I am dedicated to continuous learning and implementing user-first software solutions.
+              I have worked on <span className="font-semibold text-white">Fedora Linux</span> since 2025. My development stack spans responsive React and TypeScript front ends styled with SCSS and Tailwind, Spring Boot, Flask and Node.js backends, and mobile applications built with Flutter. I taught myself Flutter and Dart outside my curriculum, and I am dedicated to continuous learning and building user-first software.
             </p>
 
             <div className="pt-4">
