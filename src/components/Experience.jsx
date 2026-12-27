@@ -7,7 +7,7 @@ function Experience() {
       org: "Systech Limited",
       period: "Jan 2026 – Dec 2026",
       points: [
-        "Wrote SCSS for the front end of Fundmaster, Systech's main pension administration product.",
+        "Wrote SCSS for the front end of FundMaster, Systech's main pension administration product.",
         "Wrote unit tests for every function developed on a Java EE enterprise application.",
         "Built Jenkins pipelines (Docker, GitHub CLI, GitHub Webhooks) that run the tests before deployment and stop the release when a test fails.",
         "Worked on Fedora Linux and kept source control and deployment documentation current.",

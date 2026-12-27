@@ -53,7 +53,7 @@ function About() {
             </p>
 
             <p className="text-gray-300 leading-relaxed font-sans text-sm sm:text-base">
-              I am an <span className="font-semibold text-blue-400">Oracle Certified Associate (OCA) Java SE 8 Programmer</span>. During my Software Development Internship at <span className="font-semibold text-purple-400">Systech Limited</span> (Jan 2026 – Dec 2026), I wrote SCSS for <span className="font-semibold text-pink-400">Fundmaster</span>, the company's main pension administration product, and built <span className="font-semibold text-pink-400">VitalTrack</span>, an enterprise Java EE application. I wrote unit tests for every function and set up <span className="font-semibold text-white">Jenkins pipelines with Docker and GitHub Webhooks</span> that run them before each deployment and stop the release when a test fails.
+              I am an <span className="font-semibold text-blue-400">Oracle Certified Associate (OCA) Java SE 8 Programmer</span>. During my Software Development Internship at <span className="font-semibold text-purple-400">Systech Limited</span> (Jan 2026 – Dec 2026), I wrote SCSS for <span className="font-semibold text-pink-400">FundMaster</span>, the company's main pension administration product, and built <span className="font-semibold text-pink-400">VitalTrack</span>, my own Java EE project. I wrote unit tests for every function and set up <span className="font-semibold text-white">Jenkins pipelines with Docker and GitHub Webhooks</span> that run them before each deployment and stop the release when a test fails.
             </p>
 
             <p className="text-gray-300 leading-relaxed font-sans text-sm sm:text-base">

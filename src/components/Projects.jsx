@@ -6,7 +6,7 @@ function Projects() {
     {
       title: "VitalTrack",
       description:
-        "A full-stack enterprise Java EE application designed and developed during my internship at Systech Limited. Features secure enterprise modules and is fully automated with Docker and Jenkins CI/CD pipelines.",
+        "My own full-stack Java EE project, built while at Systech Limited, for accounting and pension administration. It is fully automated with Docker and Jenkins CI/CD pipelines.",
       link: "https://github.com/Abednego254/VitalTrack",
       tags: ["Java EE", "Docker", "Jenkins", "DevOps"],
     },
