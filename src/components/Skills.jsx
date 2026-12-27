@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 
 function Skills() {
   const skills = [
-    { category: "Languages", items: ["Java (SE & EE)", "Python", "JavaScript", "TypeScript", "Dart", "Kotlin", "C++"], icon: "💻" },
-    { category: "Web & Enterprise", items: ["React", "Tailwind CSS", "SCSS", "HTML", "CSS", "Spring Boot", "Flask", "Node.js", "Express", "Django"], icon: "🌐" },
-    { category: "Databases", items: ["PostgreSQL", "MySQL", "Oracle", "Firebase"], icon: "📊" },
+    { category: "Languages", items: ["Java (SE & EE)", "Python", "JavaScript", "TypeScript", "PHP", "Dart", "Kotlin", "C++"], icon: "💻" },
+    { category: "Web & Enterprise", items: ["React", "Storybook", "Tailwind CSS", "SCSS", "HTML", "CSS", "Spring Boot", "Flask", "Node.js", "Express", "Django"], icon: "🌐" },
+    { category: "Databases", items: ["PostgreSQL", "MySQL", "SQLite", "Oracle", "Firebase"], icon: "📊" },
     { category: "Mobile Development", items: ["Flutter", "Dart", "Android Studio (Kotlin)"], icon: "📱" },
     { category: "Linux & Open Source", items: ["Fedora Linux (since 2025)", "Linux command line", "Git & GitHub", "Open-source tooling"], icon: "🐧" },
     { category: "DevOps & Cloud", items: ["Docker", "Jenkins", "GitHub CLI", "GitHub Webhooks", "Google Cloud Platform", "CI/CD with automated tests"], icon: "🛠️" },

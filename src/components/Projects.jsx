@@ -13,9 +13,16 @@ function Projects() {
     {
       title: "LimaLink (Final-Year Project)",
       description:
-        "A platform connecting farmers with tractor operators. Includes a Flutter mobile app that queues actions and retries when connectivity returns, a Node.js API with role-based login, a React/TypeScript admin dashboard, real-time tracking over Socket.io and M-Pesa payments. Containerized with Docker and deployed on Google Cloud Platform. Graded A.",
+        "A platform connecting farmers with tractor operators. Includes a Flutter mobile app that queues actions and retries when connectivity returns, a Node.js API with role-based login, a React/TypeScript admin dashboard with reusable components documented in Storybook, real-time tracking over Socket.io and M-Pesa payments. Containerized with Docker and deployed on Google Cloud Platform. Graded A.",
       link: "https://github.com/Abednego254/final-year-project",
-      tags: ["Flutter", "React", "TypeScript", "Node.js", "PostgreSQL", "GCP"],
+      tags: ["Flutter", "React", "TypeScript", "Storybook", "Node.js", "PostgreSQL", "GCP"],
+    },
+    {
+      title: "Electro Shop (PHP)",
+      description:
+        "A sales and stock prototype for an electronics shop. It records who sold what and at what price, enforces price floors, rejects reused M-Pesa codes and serial numbers, and keeps a stock ledger and audit log. Plain PHP 8 with SQLite.",
+      link: "https://github.com/Abednego254/electro-shop-php",
+      tags: ["PHP", "SQLite", "JavaScript"],
     },
     {
       title: "Online Catalogue System",
